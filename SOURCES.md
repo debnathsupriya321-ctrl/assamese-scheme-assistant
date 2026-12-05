@@ -1,0 +1,11 @@
+# Sources for seed facts (checked 5 Dec 2026)
+- Orunodoi 3.0, Rs 1,250/month, 37 lakh+ women, 2026-27: https://newsonair.gov.in/assam-cm-dr-himanta-biswa-sarma-launches-orunodoi-3-0-disbursement/ (older state page still says Rs 1,000: https://assam.gov.in/scheme-page/154, newer figure used)
+- PM-JAY, Rs 5 lakh/family/year, secondary and tertiary care, pre-existing conditions from day one, no cap on family size or age: https://nha.gov.in/PM-JAY
+- PM-KISAN, Rs 6,000/year in 3 installments: https://pmkisan.gov.in/
+- Abhinandan education loan subsidy, up to Rs 50,000: https://assam.gov.in/assam-abhinandan-education-loan-subsidy-scheme (page text is loose, verify before relying)
+- Ishan Uday (eligibility, 10,000 slots, 3-5 yr): https://www.ugc.gov.in/Scholarships/stu_Scholarship5 (amount omitted on purpose)
+- Combined Merit Scholarship 2025-26 (Rs 450 UG / Rs 500 PG per month, 60% rule): http://dhe-operations.assam.gov.in/cm-scholarship-2025-26/
+- NSP: https://scholarships.gov.in/
+- Nijut Moina 2.0 (Rs 1,000/1,250/2,500 per month, 10 months, income-agnostic, 4 lakh+ girls): https://newsonair.gov.in/assam-cm-himanta-biswa-sarma-launches-mukhya-mantrir-nijut-mmoina-2-0-to-boost-girls-higher-education/
+- Atal Amrit Abhiyan (up to Rs 2 lakh/year cashless, family income below Rs 5 lakh): https://hfw.assam.gov.in/portlet-innerpage/atal-amrit-abhiyan
+- PM Mudra (up to Rs 10 lakh; Tarun Plus up to Rs 20 lakh): https://www.mudra.org.in/
