@@ -38,8 +38,11 @@ Three iterations:
    drifted from Assamese into Bengali (details in eval/results.md). A custom
    blueprint was written: Assamese only, use only facts present in the
    original answer, never add or change amounts/dates/rules.
-3. Run 2 on seed v2 with that blueprint, then full human curation into the
-   final dataset. Run 3 measures the curated dataset on the platform.
+3. Run 2 on seed v2 with that blueprint: language drift dropped to zero and
+   the run-1 hallucinations disappeared, at the cost of the platform score
+   (5.0 -> 4.1). Full human curation then produced the final dataset
+   (6.0/10, the best honest score). Run 3 confirms the same trade-off on the
+   curated set (6.0 -> 4.1 under the blueprint). Details in eval/results.md.
 
 Platform scores (Measure tab):
 | Dataset | Score |
@@ -47,7 +50,8 @@ Platform scores (Measure tab):
 | Seed v1 (21 rows) | 4.0/10 (D) |
 | Seed v2 (38 rows) | 5.0/10 (D) |
 | Adaption-adapted v1 | 6.5/10 (C) |
-| Curated final (38 rows) | 6.0/10 (C) BEFORE; adapted score in eval/results.md |
+| Curated final (38 rows) | 6.0/10 (C) - the submitted dataset |
+| Adaption-adapted v2/v3 (fact blueprint) | 4.1/10 - see eval/results.md for why |
 
 The Adaption score is treated as supporting evidence only; a held-out
 human check (EVAL.md) is the real before/after test.
