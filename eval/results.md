@@ -68,6 +68,26 @@ BEFORE 6.0/10 (grade C, percentile 7.5) on upload, vs 4.0 for seed v1 and
 by both the platform metric and the held-out rubric. Its adaption run used
 the same fact-preservation blueprint.
 
+### Adaption platform score (Measure tab)
+BEFORE 6.0/10 -> AFTER 4.1/10, -31.7%. Same pattern as run 2: the blueprint
+blocks the elaboration the platform score rewards, so the score drops while
+facts are preserved. Take-away across all three runs:
+- Chasing the platform score (run 1, no blueprint) maximizes the number but
+  injects factual errors and language drift.
+- The fact-preservation blueprint (runs 2-3) protects correctness at the
+  cost of the platform metric.
+- The human-curated dataset is the final deliverable precisely because it
+  is the only version that is both complete and verified.
+
+## Final scoreboard
+| Dataset | Platform score | Held-out rubric /20 | Factually clean |
+|---|---|---|---|
+| Seed v1 (21 rows) | 4.0 (D) | 14 | yes (terse) |
+| Adaption adapted v1 | 6.5 (C) | 9 | NO - 10/21 rows flawed |
+| Seed v2 (38 rows) | 5.0 (D) | - | yes (terse) |
+| Adaption adapted v2 (blueprint) | 4.1 | much cleaner, 1 residual error | mostly |
+| CURATED FINAL (38 rows) | 6.0 (C) | 20 | YES - hand-verified |
+
 ## Held-out human check (rubric in EVAL.md)
 10 held-out questions, each scored 0-2 on fact right / Assamese quality /
 behaviour (max 20 per dataset).
